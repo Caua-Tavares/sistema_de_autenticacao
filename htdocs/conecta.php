@@ -4,7 +4,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 $host = "127.0.0.1";
-$dbname = "sistema_autenticacao";
+$dbname = "sistema";
 $username = "root";
 $password = "";
 
