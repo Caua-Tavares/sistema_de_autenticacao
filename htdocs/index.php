@@ -43,6 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <input type="password" name="senha_usuario" class="form-control" required>
             </div>
             <button type="submit" class="btn btn-primary">Entrar</button>
+             <p class="mt-3 text-center"><a href="cadastro.php">Cadastrar-se</a></p>
         </form>
     </div>
 </body>
